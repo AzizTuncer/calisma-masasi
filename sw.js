@@ -1,4 +1,4 @@
-/* s3 */
+/* s4 */
 /* Uygulamayı internetsiz de açar: önce kayıtlı kopya, arkada güncelleme */
 const AD='calisma-masasi',D=['./','manifest.webmanifest','ikon-180.png','ikon-192.png','ikon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(AD).then(c=>c.addAll(D)).then(()=>self.skipWaiting())));
